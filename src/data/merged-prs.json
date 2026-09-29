@@ -1,6 +1,14 @@
 [
   {
     "repo": "openeverest/openeverest",
+    "number": 3204,
+    "title": "feat(rbac): enhance restore operations with RBAC enforcement and cluster support",
+    "link": "https://github.com/openeverest/openeverest/pull/3204",
+    "mergedAt": "2026-09-29T09:13:10Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
     "number": 3139,
     "title": "feat(api): add update command for backup storage management",
     "link": "https://github.com/openeverest/openeverest/pull/3139",
