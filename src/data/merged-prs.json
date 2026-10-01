@@ -1,6 +1,14 @@
 [
   {
     "repo": "openeverest/openeverest",
+    "number": 3288,
+    "title": "fix(rbac): gate instance connection credentials behind a dedicated read-connection action",
+    "link": "https://github.com/openeverest/openeverest/pull/3288",
+    "mergedAt": "2026-09-30T10:24:10Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
     "number": 3204,
     "title": "feat(rbac): enhance restore operations with RBAC enforcement and cluster support",
     "link": "https://github.com/openeverest/openeverest/pull/3204",
