@@ -1,6 +1,14 @@
 [
   {
     "repo": "openeverest/openeverest",
+    "number": 3310,
+    "title": "fix(rbac): authorize referenced resources on instance, backup and restore writes",
+    "link": "https://github.com/openeverest/openeverest/pull/3310",
+    "mergedAt": "2026-10-28T10:58:26Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
     "number": 3288,
     "title": "fix(rbac): gate instance connection credentials behind a dedicated read-connection action",
     "link": "https://github.com/openeverest/openeverest/pull/3288",
