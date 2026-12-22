@@ -1,5 +1,13 @@
 [
   {
+    "repo": "openeverest/openeverest.github.io",
+    "number": 523,
+    "title": "Publish blog posts on using the new everestctl from the terminal",
+    "link": "https://github.com/openeverest/openeverest.github.io/pull/523",
+    "mergedAt": "2026-12-21T16:57:34Z",
+    "source": "github"
+  },
+  {
     "repo": "openeverest/openeverest",
     "number": 3310,
     "title": "fix(rbac): authorize referenced resources on instance, backup and restore writes",
