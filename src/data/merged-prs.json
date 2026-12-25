@@ -1,5 +1,13 @@
 [
   {
+    "repo": "openeverest/openeverest",
+    "number": 3996,
+    "title": "feat: defaultTopology, immutable topology type, and a CLI error for unset components",
+    "link": "https://github.com/openeverest/openeverest/pull/3996",
+    "mergedAt": "2026-12-24T23:49:39Z",
+    "source": "github"
+  },
+  {
     "repo": "openeverest/openeverest.github.io",
     "number": 523,
     "title": "Publish blog posts on using the new everestctl from the terminal",
