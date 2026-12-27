@@ -1,5 +1,13 @@
 [
   {
+    "repo": "openeverest/provider-sdk",
+    "number": 95,
+    "title": "feat(generate): pass defaultTopology through to the Provider",
+    "link": "https://github.com/openeverest/provider-sdk/pull/95",
+    "mergedAt": "2026-12-27T00:34:29Z",
+    "source": "github"
+  },
+  {
     "repo": "openeverest/openeverest.github.io",
     "number": 543,
     "title": "Quote the everestctl posts' summaries so the blog list shows them",
