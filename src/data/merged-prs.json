@@ -1,5 +1,285 @@
 [
   {
+    "repo": "openeverest/provider-sdk",
+    "number": 95,
+    "title": "feat(generate): pass defaultTopology through to the Provider",
+    "link": "https://github.com/openeverest/provider-sdk/pull/95",
+    "mergedAt": "2026-12-27T00:34:29Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest.github.io",
+    "number": 543,
+    "title": "Quote the everestctl posts' summaries so the blog list shows them",
+    "link": "https://github.com/openeverest/openeverest.github.io/pull/543",
+    "mergedAt": "2026-12-26T07:13:39Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3996,
+    "title": "feat: defaultTopology, immutable topology type, and a CLI error for unset components",
+    "link": "https://github.com/openeverest/openeverest/pull/3996",
+    "mergedAt": "2026-12-24T23:49:39Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest.github.io",
+    "number": 523,
+    "title": "Publish blog posts on using the new everestctl from the terminal",
+    "link": "https://github.com/openeverest/openeverest.github.io/pull/523",
+    "mergedAt": "2026-12-21T16:57:34Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3310,
+    "title": "fix(rbac): authorize referenced resources on instance, backup and restore writes",
+    "link": "https://github.com/openeverest/openeverest/pull/3310",
+    "mergedAt": "2026-10-28T10:58:26Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3288,
+    "title": "fix(rbac): gate instance connection credentials behind a dedicated read-connection action",
+    "link": "https://github.com/openeverest/openeverest/pull/3288",
+    "mergedAt": "2026-09-30T10:24:10Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3204,
+    "title": "feat(rbac): enhance restore operations with RBAC enforcement and cluster support",
+    "link": "https://github.com/openeverest/openeverest/pull/3204",
+    "mergedAt": "2026-09-29T09:13:10Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3139,
+    "title": "feat(api): add update command for backup storage management",
+    "link": "https://github.com/openeverest/openeverest/pull/3139",
+    "mergedAt": "2026-09-16T09:30:54Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3135,
+    "title": "feat: add everestctl instance update",
+    "link": "https://github.com/openeverest/openeverest/pull/3135",
+    "mergedAt": "2026-09-16T08:57:05Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3112,
+    "title": "feat(api): make the backup storage PATCH a real JSON Merge Patch",
+    "link": "https://github.com/openeverest/openeverest/pull/3112",
+    "mergedAt": "2026-09-06T17:52:04Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3132,
+    "title": "fix(cli): error out on invalid subcommands of parent commands",
+    "link": "https://github.com/openeverest/openeverest/pull/3132",
+    "mergedAt": "2026-09-06T07:39:31Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 3055,
+    "title": "feat(api): add PATCH support to the Instance API",
+    "link": "https://github.com/openeverest/openeverest/pull/3055",
+    "mergedAt": "2026-08-31T15:17:42Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2992,
+    "title": "fix: update command argument handling to accept no arguments and show help",
+    "link": "https://github.com/openeverest/openeverest/pull/2992",
+    "mergedAt": "2026-08-22T10:56:38Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2863,
+    "title": "Refactor delete response handling and add backup delete command",
+    "link": "https://github.com/openeverest/openeverest/pull/2863",
+    "mergedAt": "2026-08-12T13:23:46Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2847,
+    "title": "feat: add restore delete command with confirmation and wait options",
+    "link": "https://github.com/openeverest/openeverest/pull/2847",
+    "mergedAt": "2026-08-12T13:08:31Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2808,
+    "title": "Extract shared HTTP-poll classification into pkg/cli/wait",
+    "link": "https://github.com/openeverest/openeverest/pull/2808",
+    "mergedAt": "2026-08-09T09:00:13Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2765,
+    "title": "Ctl everestctl backup storage delete",
+    "link": "https://github.com/openeverest/openeverest/pull/2765",
+    "mergedAt": "2026-08-06T07:04:14Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2762,
+    "title": "feat(instance): add instance delete command",
+    "link": "https://github.com/openeverest/openeverest/pull/2762",
+    "mergedAt": "2026-08-04T06:55:17Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2671,
+    "title": "everestctl: add backup-storage create subcommand",
+    "link": "https://github.com/openeverest/openeverest/pull/2671",
+    "mergedAt": "2026-08-03T09:05:02Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2656,
+    "title": "everestctl: add restore create subcommand",
+    "link": "https://github.com/openeverest/openeverest/pull/2656",
+    "mergedAt": "2026-07-30T07:07:50Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2648,
+    "title": "Add restore management commands and list functionality",
+    "link": "https://github.com/openeverest/openeverest/pull/2648",
+    "mergedAt": "2026-07-28T12:10:14Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2599,
+    "title": "everestctl: add backup create subcommand",
+    "link": "https://github.com/openeverest/openeverest/pull/2599",
+    "mergedAt": "2026-07-27T16:21:21Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2600,
+    "title": "Add --wait flag to instance create",
+    "link": "https://github.com/openeverest/openeverest/pull/2600",
+    "mergedAt": "2026-07-27T13:24:43Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2597,
+    "title": "Implement backup management commands and listing functionality",
+    "link": "https://github.com/openeverest/openeverest/pull/2597",
+    "mergedAt": "2026-07-23T10:11:27Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2573,
+    "title": "Add backup-storage list subcommand to everestctl",
+    "link": "https://github.com/openeverest/openeverest/pull/2573",
+    "mergedAt": "2026-07-18T08:14:10Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2565,
+    "title": "Ctl everestctl backup class list",
+    "link": "https://github.com/openeverest/openeverest/pull/2565",
+    "mergedAt": "2026-07-17T19:18:14Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2563,
+    "title": "everestctl: add instance list subcommand",
+    "link": "https://github.com/openeverest/openeverest/pull/2563",
+    "mergedAt": "2026-07-17T19:17:19Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2564,
+    "title": "Add provider list subcommand to Everestctl",
+    "link": "https://github.com/openeverest/openeverest/pull/2564",
+    "mergedAt": "2026-07-16T09:48:00Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2518,
+    "title": "everestctl: add --preset flag to instance create",
+    "link": "https://github.com/openeverest/openeverest/pull/2518",
+    "mergedAt": "2026-07-16T02:36:43Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2519,
+    "title": "everestctl instance status: add --watch/-w flag",
+    "link": "https://github.com/openeverest/openeverest/pull/2519",
+    "mergedAt": "2026-07-13T08:56:28Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2480,
+    "title": "instance: implement everestctl instance create",
+    "link": "https://github.com/openeverest/openeverest/pull/2480",
+    "mergedAt": "2026-07-01T15:21:52Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2443,
+    "title": "auth: implement everestctl auth logout",
+    "link": "https://github.com/openeverest/openeverest/pull/2443",
+    "mergedAt": "2026-06-25T09:56:25Z",
+    "source": "github"
+  },
+  {
+    "repo": "openeverest/openeverest",
+    "number": 2372,
+    "title": "cli: add everestctl auth login",
+    "link": "https://github.com/openeverest/openeverest/pull/2372",
+    "mergedAt": "2026-06-23T16:54:43Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/RideSync",
+    "number": 15,
+    "title": "Financial records",
+    "link": "https://github.com/VijetaPriya47/RideSync/pull/15",
+    "mergedAt": "2026-04-07T10:06:15Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/RideSync",
+    "number": 5,
+    "title": "Carpooling safe",
+    "link": "https://github.com/VijetaPriya47/RideSync/pull/5",
+    "mergedAt": "2026-03-31T03:57:02Z",
+    "source": "github"
+  },
+  {
     "repo": "gitlab-org/terraform-provider-gitlab",
     "number": 2894,
     "title": "Refactor: centralize token rotation logic into shared interface",
@@ -8,12 +288,36 @@
     "source": "gitlab"
   },
   {
+    "repo": "kubernetes-sigs/cluster-api-provider-aws",
+    "number": 5861,
+    "title": "🌱 fix(test): resolve flaky TestROSANetworkReconciler_Reconcile by using Eventually",
+    "link": "https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/5861",
+    "mergedAt": "2026-02-17T14:55:06Z",
+    "source": "github"
+  },
+  {
+    "repo": "kubernetes-sigs/cluster-api",
+    "number": 13239,
+    "title": "🐛 CAPD: Remove finalizers during deletion if ownerRef was never set for cluster controllers",
+    "link": "https://github.com/kubernetes-sigs/cluster-api/pull/13239",
+    "mergedAt": "2026-02-04T17:58:30Z",
+    "source": "github"
+  },
+  {
     "repo": "gitlab-org/terraform-provider-gitlab",
     "number": 2802,
     "title": "Add gitlab_project_package_dependency_proxy resource",
     "link": "https://gitlab.com/gitlab-org/terraform-provider-gitlab/-/merge_requests/2802",
     "mergedAt": "2025-12-29T20:07:18.921Z",
     "source": "gitlab"
+  },
+  {
+    "repo": "kubernetes/kubernetes",
+    "number": 135217,
+    "title": "Fix goroutine leak in TestNodeSyncResync",
+    "link": "https://github.com/kubernetes/kubernetes/pull/135217",
+    "mergedAt": "2025-12-18T03:59:39Z",
+    "source": "github"
   },
   {
     "repo": "gitlab-org/terraform-provider-gitlab",
@@ -40,6 +344,14 @@
     "source": "gitlab"
   },
   {
+    "repo": "VijetaPriya47/RideSync",
+    "number": 1,
+    "title": "Init01",
+    "link": "https://github.com/VijetaPriya47/RideSync/pull/1",
+    "mergedAt": "2025-11-10T03:56:51Z",
+    "source": "github"
+  },
+  {
     "repo": "gitlab-org/terraform-provider-gitlab",
     "number": 2722,
     "title": "Changes - Updated DetermineExpiryDate function signature in utils/expiry_date.go to handle the new return type",
@@ -54,5 +366,77 @@
     "link": "https://gitlab.com/gitlab-org/terraform-provider-gitlab/-/merge_requests/2721",
     "mergedAt": "2025-10-25T01:08:59.441Z",
     "source": "gitlab"
+  },
+  {
+    "repo": "VijetaPriya47/vijetapriya47.github.io",
+    "number": 6,
+    "title": "Update 2136 E - By the Assignment.md",
+    "link": "https://github.com/VijetaPriya47/vijetapriya47.github.io/pull/6",
+    "mergedAt": "2025-09-18T00:27:37Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/HelloUser",
+    "number": 1,
+    "title": "Generate comprehensive api documentation",
+    "link": "https://github.com/VijetaPriya47/HelloUser/pull/1",
+    "mergedAt": "2025-09-14T14:04:16Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/vijetapriya47.github.io",
+    "number": 5,
+    "title": "Rename 2136 E By the Assignment.md to 2136 E - By the Assignment.md",
+    "link": "https://github.com/VijetaPriya47/vijetapriya47.github.io/pull/5",
+    "mergedAt": "2025-08-28T22:37:00Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/vijetapriya47.github.io",
+    "number": 4,
+    "title": "Update 2136 E. By the Assignment",
+    "link": "https://github.com/VijetaPriya47/vijetapriya47.github.io/pull/4",
+    "mergedAt": "2025-08-28T20:54:12Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/vijetapriya47.github.io",
+    "number": 2,
+    "title": "Delete docs/tutorial-extras directory",
+    "link": "https://github.com/VijetaPriya47/vijetapriya47.github.io/pull/2",
+    "mergedAt": "2025-08-26T13:34:38Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/vijetapriya47.github.io",
+    "number": 1,
+    "title": "profile-pic",
+    "link": "https://github.com/VijetaPriya47/vijetapriya47.github.io/pull/1",
+    "mergedAt": "2025-08-26T12:48:44Z",
+    "source": "github"
+  },
+  {
+    "repo": "volcano-sh/website",
+    "number": 377,
+    "title": "fix: improve language switching in single blog pages",
+    "link": "https://github.com/volcano-sh/website/pull/377",
+    "mergedAt": "2025-05-14T11:33:43Z",
+    "source": "github"
+  },
+  {
+    "repo": "VijetaPriya47/Portfolio_static",
+    "number": 1,
+    "title": "Add GitHub and Live Demo buttons to project cards",
+    "link": "https://github.com/VijetaPriya47/Portfolio_static/pull/1",
+    "mergedAt": "2025-04-17T14:57:42Z",
+    "source": "github"
+  },
+  {
+    "repo": "hyperledger-labs/fablo",
+    "number": 521,
+    "title": "Fix #519: Check if post-generate.sh exists before executing",
+    "link": "https://github.com/hyperledger-labs/fablo/pull/521",
+    "mergedAt": "2025-04-13T19:18:30Z",
+    "source": "github"
   }
 ]
